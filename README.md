@@ -18,6 +18,8 @@
 
 ## 성과 / 정량 지표 (Distill Eval)
 
+**LLM(Qwen0.5b-instruct)**
+
 기준 실험: `distill_pipeline_output/eval/final_eval/g4nca6b2/20260323_193547`
 
 - **Val (n=944)**: ROUGE-1 `0.8094`, ROUGE-2 `0.6665`, ROUGE-L `0.8083`, BERTScore-F1 `0.8381`
@@ -25,6 +27,14 @@
 - **LLM-as-a-Judge (n=50, gpt-4o)**: 평균 점수 `3.85/5.0`
 - **구조 안정성(KD/SFT 분석, n=50)**: JSON 파싱 성공률 `100%`, 스키마 정확도 `100%`
 - **출력 길이 안정성**: 예측/참조 길이 비율 `1.0229` (과도한 길이 드리프트 없음)
+
+**DeepFM(추천/랭킹 모델)**
+
+- **auc**: `0.6426`,
+- **ndcg@5**: `0.2209`,
+- **ndcg@10**: `0.2209`,
+- **recall@5**: `0.2209`,
+- **recall@10**: `0.2209`
 
 ## 5분 실행 (Quick Start)
 
