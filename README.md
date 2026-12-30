@@ -20,6 +20,8 @@
 
 **LLM(Qwen0.5b-instruct)**
 
+실험 결과/데이터/모델 버저닝: https://wandb.ai/jin-soo-none/tasteam-distill/artifacts/eval-report/distill-eval-report/v31/overview
+
 기준 실험: `distill_pipeline_output/eval/final_eval/g4nca6b2/20260323_193547`
 
 - **Val (n=944)**: ROUGE-1 `0.8094`, ROUGE-2 `0.6665`, ROUGE-L `0.8083`, BERTScore-F1 `0.8381`
@@ -29,6 +31,8 @@
 - **출력 길이 안정성**: 예측/참조 길이 비율 `1.0229` (과도한 길이 드리프트 없음)
 
 **DeepFM(추천/랭킹 모델)**
+
+실험 결과/데이터/모델 버저닝: https://wandb.ai/jin-soo-none/deepfm-pipeline/artifacts/evaluation/evaluation_report/v20
 
 - **auc**: `0.6426`
 - **ndcg@5**: `0.2209`
